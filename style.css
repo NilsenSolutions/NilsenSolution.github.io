@@ -105,6 +105,13 @@ h1 { font-size: clamp(2.3rem, 6.5vw, 4.4rem); max-width: 16ch; }
 .knapp:hover { border-color: var(--blekk); transform: translateY(-1px); }
 .knapp-hoved { background: var(--blekk); color: var(--papir); border-color: var(--blekk); }
 
+/* Prosjekttavlen */
+
+.tavle { padding: clamp(3rem, 8vw, 5rem) 0; }
+.tavle-hode { margin-bottom: 2.5rem; }
+.tavle-hode h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+.tavle-hode .ingress { margin-top: 0.75rem; }
+
 /* Seksjoner */
 
 .seksjon { padding: clamp(3rem, 8vw, 5rem) 0; border-top: 1px solid var(--strek); }
@@ -152,9 +159,8 @@ h1 { font-size: clamp(2.3rem, 6.5vw, 4.4rem); max-width: 16ch; }
 .prosjekt-neste .prosjekt-type { color: var(--dempet); margin-bottom: 0.4rem; }
 .prosjekt-neste p:last-child { margin: 0; font-weight: 600; font-size: 1.1rem; }
 
-/* Om og kontakt */
+/* Kontakt */
 
-.om-tekst { max-width: 42rem; margin: 0; font-size: 1.2rem; }
 
 .kontakt-valg { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
 .kontakt-valg a {

@@ -8,7 +8,7 @@ Ren HTML og CSS. Ingen byggesteg og ingen avhengigheter utenom Google Fonts (Man
 
 | Fil | Innhold |
 | --- | --- |
-| `index.html` | Hele siden: toppen, prosjektene, om og kontakt |
+| `index.html` | Hele siden: prosjekttavlen og kontakt |
 | `style.css` | Utseende, med lyst og mørkt tema etter systemet |
 | `bilder/` | Bilder til prosjektkortene |
 | `favicon.svg` | Ikonet i fanen |
