@@ -116,9 +116,9 @@ main { display: flex; flex-direction: column; gap: clamp(64px, 9vw, 112px); padd
 }
 
 .rute-bilde { position: relative; display: block; flex: 1.25 1 520px; min-height: 300px; background: var(--skifer); }
-.rute-bilde img, .rute-bilde svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.rute-bilde img { object-fit: cover; object-position: left top; transition: transform 0.4s ease; }
-a.rute-bilde:hover img { transform: scale(1.02); }
+.rute-bilde > img, .rute-skisse svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.rute-bilde > img { object-fit: cover; object-position: left top; transition: transform 0.4s ease; }
+a.rute-bilde:hover > img { transform: scale(1.02); }
 .rute-skisse { background: #1d2b38; }
 .sti { stroke: var(--alpeglod); }
 .sti-start { fill: var(--alpeglod); }
@@ -261,4 +261,64 @@ a.rute-bilde:hover img { transform: scale(1.02); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
+}
+
+/* Rute 01: Karaffelkameratene i sine egne farger, med kameratene og båndet med vinord */
+
+.kk-plakat {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #eef3ea;
+  color: #2f5ba8;
+  text-decoration: none;
+}
+.kk-scene {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  padding: clamp(24px, 3.5vw, 44px) clamp(20px, 3vw, 40px) 12px;
+}
+.kk-tittel {
+  margin: 0 0 auto;
+  align-self: flex-start;
+  max-width: 7.5em;
+  font-family: "Permanent Marker", "Comic Sans MS", cursive;
+  font-size: clamp(2.1rem, 3.9vw, 3.4rem);
+  line-height: 1.02;
+  transform: rotate(-2deg);
+  transform-origin: left center;
+}
+.kk-kamerater {
+  flex: 0 0 auto;
+  max-height: 270px;
+  width: 54%;
+  height: auto;
+  transition: transform 0.4s ease;
+}
+a.kk-plakat:hover .kk-kamerater { transform: translateY(-4px); }
+
+.kk-band { overflow: hidden; background: #2f5ba8; color: #fff; padding: 11px 0; }
+.kk-spor {
+  display: flex;
+  width: max-content;
+  gap: 2.2rem;
+  font-family: "Permanent Marker", "Comic Sans MS", cursive;
+  font-size: 1.15rem;
+  white-space: nowrap;
+  animation: kk-rull 60s linear infinite;
+}
+.kk-plakat:hover .kk-spor { animation-play-state: paused; }
+@keyframes kk-rull { to { transform: translateX(calc(-50% - 1.1rem)); } }
+
+@media (max-width: 560px) {
+  .kk-scene { flex-direction: column; align-items: stretch; }
+  .kk-tittel { margin-bottom: 4px; }
+  .kk-kamerater { width: 72%; align-self: flex-end; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kk-spor { animation: none; }
 }
