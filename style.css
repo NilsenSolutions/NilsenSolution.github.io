@@ -281,9 +281,10 @@ a.rute-bilde:hover > img { transform: scale(1.02); }
   gap: 8px;
   padding: clamp(24px, 3.5vw, 44px) clamp(20px, 3vw, 40px) 12px;
 }
+.kk-venstre { align-self: stretch; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; padding-bottom: 14px; }
 .kk-tittel {
-  margin: 0 0 auto;
-  align-self: flex-start;
+  margin: 0;
+
   max-width: 7.5em;
   font-family: "Permanent Marker", "Comic Sans MS", cursive;
   font-size: clamp(2.1rem, 3.9vw, 3.4rem);
@@ -321,4 +322,36 @@ a.kk-plakat:hover .kk-kamerater { transform: translateY(-4px); }
 
 @media (prefers-reduced-motion: reduce) {
   .kk-spor { animation: none; }
+}
+
+.kk-steg { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; counter-reset: kk; }
+.kk-steg li {
+  counter-increment: kk;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px 8px 8px;
+  width: max-content;
+  background: #fff;
+  border-left: 5px solid #2f5ba8;
+  border-radius: 10px;
+  color: #2b2b2b;
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-shadow: 0 1px 0 #d6dfd1;
+}
+.kk-steg li:nth-child(2) { border-left-color: #dda829; }
+.kk-steg li:nth-child(3) { border-left-color: #2e7d4f; }
+.kk-steg li::before {
+  content: counter(kk);
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #2f5ba8;
+  color: #fff;
+  font-family: "Permanent Marker", "Comic Sans MS", cursive;
+  font-size: 0.85rem;
+  font-weight: 400;
 }
