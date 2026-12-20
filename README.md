@@ -1,16 +1,18 @@
 # NilsenSolution
 
-Hovedsiden for **nilsensolution.no**: en prosjektvegg som viser til prosjektene NilsenSolution har laget.
+Hovedsiden for **nilsensolution.no**: en prosjekttavle der hvert prosjekt er en «rute».
 
-Ren HTML og CSS. Ingen byggesteg og ingen avhengigheter utenom Google Fonts (Manrope).
+Ren HTML og CSS. Ingen byggesteg og ingen avhengigheter utenom Google Fonts (Bricolage Grotesque og Inter).
+
+Utseendet heter Fjordlys. Fargene er hentet fra kveldsbildet øverst på siden og står som variabler øverst i `style.css`.
 
 ## Filer
 
 | Fil | Innhold |
 | --- | --- |
-| `index.html` | Hele siden: prosjekttavlen og kontakt |
-| `style.css` | Utseende, med lyst og mørkt tema etter systemet |
-| `bilder/` | Bilder til prosjektkortene |
+| `index.html` | Hele siden: toppbildet, rutene og kontakt |
+| `style.css` | Utseende (Fjordlys, mørkt) |
+| `bilder/` | Toppbildet (1200 og 2400 px), skjermbilder til rutene og bildet bak kontakt. Bildene er tatt av Marius Nilsen |
 | `favicon.svg` | Ikonet i fanen |
 | `404.html` | Siden som vises når en adresse ikke finnes |
 | `robots.txt`, `sitemap.xml` | For søkemotorene |
@@ -19,8 +21,9 @@ Ren HTML og CSS. Ingen byggesteg og ingen avhengigheter utenom Google Fonts (Man
 ## Legge til et prosjekt
 
 1. Ta et skjermbilde av prosjektet (helst 1200 × 667) og legg det i `bilder/`.
-2. I `index.html`: kopier hele `<article class="prosjekt">` og bytt bilde, type, tittel, tekst, merker og lenke.
-3. Når det ikke lenger trengs, fjerner du kortet «Neste prosjekt er på tegnebrettet».
+2. I `index.html`: kopier en hel `<article class="rute">` og bytt nummer, status, bilde, tekst, fakta og lenke.
+3. Status settes med klasser: `status-live` og `rute-merke-live` for prosjekter som er i bruk, `status-planlegges` og `rute-merke-planlegges` for prosjekter som er på vei. Et prosjekt uten skjermbilde kan bruke høydekurve-skissen fra Rute 02.
+4. Oppdater tellingen over rutene, og flytt «Ledig»-feltet til neste nummer.
 
 Etter endringer i `style.css`: øk versjonsnummeret (`?v=…`) i `index.html` og `404.html`, så nettleserne henter ny fil.
 

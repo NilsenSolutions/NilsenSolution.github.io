@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NilsenSolution – digitale prosjekter av Marius Nilsen</title>
-  <meta name="description" content="NilsenSolution lager nettsider og apper, fra idé til ferdig produkt. Se prosjektene, blant annet Karaffelkameratene: vinsmaking med fasit og kåring.">
+  <title>NilsenSolution</title>
+  <meta name="description" content="Prosjekttavla til NilsenSolution: nettsider og apper laget av Marius Nilsen, blant annet Karaffelkameratene.">
   <link rel="canonical" href="https://nilsensolution.no/">
   <meta property="og:title" content="NilsenSolution">
-  <meta property="og:description" content="Nettsider og apper, fra idé til ferdig produkt. Se prosjektene.">
+  <meta property="og:description" content="Prosjekttavla med nettsider og apper fra NilsenSolution.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nilsensolution.no/">
-  <meta property="og:image" content="https://nilsensolution.no/bilder/karaffelkameratene.jpg">
-  <meta name="theme-color" content="#faf9f6">
+  <meta property="og:image" content="https://nilsensolution.no/bilder/tinder-kveld-1200.jpg">
+  <meta name="theme-color" content="#121a23">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -38,70 +38,117 @@
 </head>
 <body>
 
-  <header class="topp">
-    <div class="ramme topp-indre">
-      <a href="/" class="logo" aria-label="NilsenSolution, til toppen">
+  <section class="helt">
+    <img class="helt-bilde"
+         src="bilder/tinder-kveld-1200.jpg"
+         srcset="bilder/tinder-kveld-1200.jpg 1200w, bilder/tinder-kveld-2400.jpg 2400w"
+         sizes="100vw"
+         alt="Tinder i kveldslys over en fjord med holmer og skjær"
+         width="2400" height="1600" fetchpriority="high">
+
+    <header class="topp ramme">
+      <a href="/" class="logo" aria-label="NilsenSolution, til forsiden">
         <span class="logo-navn">NILSEN</span>
         <span class="logo-linje"><span></span>SOLUTION</span>
       </a>
       <nav aria-label="Hovedmeny">
         <a href="#prosjekter">Prosjekter</a>
-        <a href="#kontakt">Kontakt</a>
+        <a href="#kontakt" class="nav-kontakt">Kontakt</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main>
-    <section id="prosjekter" class="tavle ramme" aria-labelledby="prosjekter-tittel">
-      <div class="tavle-hode">
-        <h1 id="prosjekter-tittel">Prosjekter</h1>
-        <p class="ingress">Nettsider og apper fra NilsenSolution.</p>
+    <div class="helt-tekst ramme">
+      <h1>Prosjekttavla</h1>
+      <p>Nettsider og apper fra NilsenSolution.</p>
+    </div>
+
+    <svg class="fjellkant" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 96 L90 70 L170 88 L260 52 L340 80 L430 60 L520 92 L610 66 L700 84 L800 44 L880 72 L980 58 L1080 90 L1170 64 L1260 82 L1350 56 L1440 74 L1440 140 L0 140 Z" opacity="0.5"/>
+      <path d="M0 118 L120 96 L220 112 L330 90 L450 114 L560 98 L690 120 L820 100 L940 116 L1060 96 L1190 118 L1310 102 L1440 112 L1440 140 L0 140 Z"/>
+    </svg>
+  </section>
+
+  <main class="ramme">
+    <section id="prosjekter" class="prosjekter" aria-labelledby="prosjekter-tittel">
+      <div class="seksjon-hode">
+        <h2 id="prosjekter-tittel">Prosjekter</h2>
+        <p class="telling"><span class="live">1 live</span> og <span class="planlegges">1 under planlegging</span></p>
       </div>
 
-      <div class="prosjekter">
-        <!-- Nytt prosjekt: kopier hele <article> og bytt bilde, tekst og lenke -->
-        <article class="prosjekt">
-          <a class="prosjekt-bilde" href="https://karaffelkameratene.no/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-            <img src="bilder/karaffelkameratene.jpg" alt="" width="1200" height="667" loading="lazy">
-          </a>
-          <div class="prosjekt-tekst">
-            <p class="prosjekt-type">Webapp · Vinklubber</p>
-            <h3>Karaffelkameratene</h3>
-            <p>Gjør vinkvelden til en blindsmaking med poeng. Påmelding, gjetting fra mobilen, fasit på storskjerm og kåring av kveldens vinkjenner. Flere vinklubber kan bruke den, hver med sin egen gjeng.</p>
-            <ul class="merker" aria-label="Funksjoner">
-              <li>Påmelding</li>
-              <li>Kveldsmodus på mobil</li>
-              <li>Storskjerm</li>
-              <li>Vinlogg</li>
-            </ul>
-            <a class="knapp knapp-hoved" href="https://karaffelkameratene.no/" target="_blank" rel="noopener">Gå til karaffelkameratene.no <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <div class="prosjekt-neste">
-          <p class="prosjekt-type">Kommer</p>
-          <p>Neste prosjekt er på tegnebrettet.</p>
+      <!-- Nytt prosjekt: kopier en hel <article class="rute">, bytt nummer, status, bilde, tekst og lenke -->
+      <article class="rute">
+        <a class="rute-bilde" href="https://karaffelkameratene.no/" tabindex="-1" aria-hidden="true">
+          <img src="bilder/karaffelkameratene.jpg" alt="" width="1200" height="667" loading="lazy">
+          <span class="status status-live">Live</span>
+        </a>
+        <div class="rute-tekst">
+          <p class="rute-merke rute-merke-live">Rute 01</p>
+          <h3>Karaffelkameratene</h3>
+          <p>Gjør vinkvelden til en blindsmaking med poeng. Alle gjetter fra mobilen, fasiten kommer på storskjermen, og kvelden ender med en kåring.</p>
+          <dl class="fakta">
+            <dt>Type</dt><dd>Webapp</dd>
+            <dt>For</dt><dd>Vinklubber og vennegjenger</dd>
+            <dt>Brukes på</dt><dd>Mobil og storskjerm</dd>
+          </dl>
+          <a class="knapp" href="https://karaffelkameratene.no/">Åpne karaffelkameratene.no</a>
         </div>
+      </article>
+
+      <article class="rute">
+        <div class="rute-bilde rute-skisse">
+          <svg viewBox="0 0 600 400" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Skisse: en tursti tegnet over høydekurver opp til en topp">
+            <g fill="none" stroke-width="1.5">
+              <path d="M60 330 C40 230 130 120 260 90 C400 60 560 110 570 220 C580 330 470 380 330 385 C200 390 80 400 60 330 Z" stroke="#2f4456"/>
+              <path d="M110 310 C100 235 170 150 275 128 C390 105 510 145 515 225 C520 305 430 345 320 348 C215 351 120 370 110 310 Z" stroke="#354b5e"/>
+              <path d="M165 292 C160 238 215 178 290 162 C375 145 465 175 465 232 C465 290 400 315 318 316 C240 317 170 335 165 292 Z" stroke="#3c5367"/>
+              <path d="M215 270 C215 235 255 200 305 192 C362 183 420 203 418 240 C416 276 372 290 318 290 C268 290 217 300 215 270 Z" stroke="#455d72"/>
+              <path d="M262 252 C262 232 290 214 320 212 C352 210 380 224 378 244 C376 263 350 270 320 270 C292 270 262 272 262 252 Z" stroke="#51697f"/>
+              <path d="M300 240 C300 230 312 224 326 224 C340 224 350 231 349 240 C348 249 338 252 326 252 C312 252 300 250 300 240 Z" stroke="#61798f"/>
+            </g>
+            <path class="sti" d="M40 380 C90 350 120 362 160 330 C200 298 188 272 235 262 C280 252 292 282 302 262 C310 248 318 242 325 240" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 10"/>
+            <circle class="sti-start" cx="40" cy="380" r="7"/>
+            <path d="M326 222 L338 242 L314 242 Z" fill="#e3e9ee"/>
+          </svg>
+          <span class="status status-planlegges">Under planlegging</span>
+        </div>
+        <div class="rute-tekst">
+          <p class="rute-merke rute-merke-planlegges">Rute 02</p>
+          <h3>Norgeskart i 3D</h3>
+          <p>Et tredimensjonalt kart over Norge der turene dine fra Strava tegnes rett i terrenget: løpeturene, fjellturene og toppene du har stått på.</p>
+          <dl class="fakta">
+            <dt>Type</dt><dd>Webapp</dd>
+            <dt>For</dt><dd>Alle som løper og går i fjellet</dd>
+            <dt>Henter fra</dt><dd>Strava</dd>
+          </dl>
+          <p class="rute-notat">Arbeidstittel. Lenken kommer når første versjon er klar.</p>
+        </div>
+      </article>
+
+      <div class="rute-ledig">
+        <p class="rute-merke">Rute 03</p>
+        <p>Ledig.</p>
       </div>
     </section>
 
-    <section id="kontakt" class="seksjon ramme kontakt" aria-labelledby="kontakt-tittel">
-      <div class="seksjon-hode">
-        <h2 id="kontakt-tittel">Kontakt</h2>
-        <p>Har du en idé, eller lurer du på noe om prosjektene?</p>
-      </div>
-      <div class="kontakt-valg">
-        <a href="mailto:marius@nilsensolution.no"><span>E-post</span>marius@nilsensolution.no</a>
-        <a href="tel:+4747484344"><span>Telefon</span>474 84 344</a>
+    <section id="kontakt" class="kontakt" aria-labelledby="kontakt-tittel">
+      <img src="bilder/veien-over-fjaera.jpg" alt="" width="1600" height="1066" loading="lazy">
+      <div class="kontakt-innhold">
+        <div>
+          <h2 id="kontakt-tittel">Har du en idé?</h2>
+          <p>Ta kontakt, så tar vi en prat.</p>
+        </div>
+        <div class="kontakt-valg">
+          <a class="knapp" href="mailto:marius@nilsensolution.no">marius@nilsensolution.no</a>
+          <a class="knapp knapp-strek" href="tel:+4747484344">474 84 344</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="bunn">
-    <div class="ramme bunn-indre">
-      <span>© <span id="aar">2026</span> NilsenSolution</span>
-      <a href="#">Til toppen ↑</a>
-    </div>
+  <footer class="bunn ramme">
+    <span>© <span id="aar">2026</span> NilsenSolution</span>
+    <span>Bilder: Marius Nilsen</span>
+    <a href="#">Til toppen</a>
   </footer>
 
   <script>document.getElementById('aar').textContent = new Date().getFullYear();</script>
