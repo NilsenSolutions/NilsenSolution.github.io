@@ -1,0 +1,198 @@
+:root {
+  --papir: #faf9f6;
+  --flate: #ffffff;
+  --blekk: #14161a;
+  --dempet: #5b616b;
+  --strek: #e3e1db;
+  --aksent: #1f5fbf;
+  --aksent-blekk: #ffffff;
+  --skygge: 0 1px 2px rgb(20 22 26 / 5%), 0 8px 24px rgb(20 22 26 / 6%);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papir: #121417;
+    --flate: #1a1d21;
+    --blekk: #eef0f2;
+    --dempet: #a3a9b2;
+    --strek: #2c3036;
+    --aksent: #6b9bff;
+    --aksent-blekk: #0d1016;
+    --skygge: 0 1px 2px rgb(0 0 0 / 30%), 0 8px 24px rgb(0 0 0 / 25%);
+    color-scheme: dark;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+
+body {
+  margin: 0;
+  background: var(--papir);
+  color: var(--blekk);
+  font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+
+a { color: inherit; }
+
+:focus-visible { outline: 2px solid var(--aksent); outline-offset: 3px; border-radius: 4px; }
+
+.ramme { width: min(1100px, 100% - 2rem); margin-inline: auto; }
+
+/* Toppen */
+
+.topp {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: color-mix(in srgb, var(--papir) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--strek);
+}
+
+.topp-indre { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 4.25rem; }
+
+.logo { display: inline-flex; flex-direction: column; text-decoration: none; line-height: 1; }
+.logo-navn { font-weight: 800; font-size: 1.45rem; letter-spacing: 0.14em; }
+.logo-linje { display: flex; align-items: center; gap: 0.4rem; margin-top: 0.25rem; font-size: 0.55rem; font-weight: 600; letter-spacing: 0.32em; }
+.logo-linje span { flex: 1; height: 3px; background: currentColor; }
+
+nav { display: flex; gap: clamp(0.75rem, 3vw, 2rem); }
+nav a { text-decoration: none; font-weight: 500; font-size: 0.95rem; color: var(--dempet); }
+nav a:hover { color: var(--blekk); }
+
+/* Helten */
+
+.helt { padding: clamp(4rem, 12vw, 8rem) 0 clamp(3rem, 8vw, 5rem); }
+
+.overtittel, .prosjekt-type {
+  margin: 0 0 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--aksent);
+}
+
+h1, h2, h3 { margin: 0; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; }
+
+h1 { font-size: clamp(2.3rem, 6.5vw, 4.4rem); max-width: 16ch; }
+
+.ingress { max-width: 38rem; margin: 1.5rem 0 0; font-size: clamp(1.1rem, 2vw, 1.3rem); color: var(--dempet); }
+
+.knapper { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.25rem; }
+
+.knapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.8rem 1.35rem;
+  border: 1px solid var(--strek);
+  border-radius: 999px;
+  background: var(--flate);
+  font-weight: 600;
+  font-size: 0.98rem;
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.knapp:hover { border-color: var(--blekk); transform: translateY(-1px); }
+.knapp-hoved { background: var(--blekk); color: var(--papir); border-color: var(--blekk); }
+
+/* Seksjoner */
+
+.seksjon { padding: clamp(3rem, 8vw, 5rem) 0; border-top: 1px solid var(--strek); }
+
+.seksjon-hode { margin-bottom: 2.5rem; }
+.seksjon-hode h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
+.seksjon-hode p { margin: 0.6rem 0 0; color: var(--dempet); }
+
+/* Prosjekter */
+
+.prosjekter { display: grid; gap: 1.5rem; }
+
+.prosjekt {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  overflow: hidden;
+  background: var(--flate);
+  border: 1px solid var(--strek);
+  border-radius: 20px;
+  box-shadow: var(--skygge);
+}
+
+.prosjekt-bilde { display: block; overflow: hidden; background: var(--strek); }
+.prosjekt-bilde img { width: 100%; height: 100%; object-fit: cover; object-position: left top; transition: transform 0.4s ease; }
+.prosjekt:hover .prosjekt-bilde img { transform: scale(1.02); }
+
+.prosjekt-tekst { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(1.5rem, 4vw, 2.75rem); }
+.prosjekt-tekst h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.prosjekt-tekst > p:not(.prosjekt-type) { margin: 0.9rem 0 0; color: var(--dempet); }
+.prosjekt-tekst .knapp { margin-top: auto; }
+
+.merker { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1.25rem 0 1.75rem; padding: 0; list-style: none; }
+.merker li { padding: 0.25rem 0.7rem; border: 1px solid var(--strek); border-radius: 999px; font-size: 0.82rem; font-weight: 500; color: var(--dempet); }
+
+.prosjekt-neste {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 9rem;
+  padding: 1.75rem 2rem;
+  border: 1.5px dashed var(--strek);
+  border-radius: 20px;
+  color: var(--dempet);
+}
+.prosjekt-neste .prosjekt-type { color: var(--dempet); margin-bottom: 0.4rem; }
+.prosjekt-neste p:last-child { margin: 0; font-weight: 600; font-size: 1.1rem; }
+
+/* Om og kontakt */
+
+.om-tekst { max-width: 42rem; margin: 0; font-size: 1.2rem; }
+
+.kontakt-valg { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.kontakt-valg a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1.4rem 1.6rem;
+  background: var(--flate);
+  border: 1px solid var(--strek);
+  border-radius: 16px;
+  font-weight: 600;
+  font-size: 1.15rem;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: border-color 0.15s ease;
+}
+.kontakt-valg a:hover { border-color: var(--blekk); }
+.kontakt-valg span { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dempet); }
+
+/* Bunnen */
+
+.bunn { border-top: 1px solid var(--strek); font-size: 0.9rem; color: var(--dempet); }
+.bunn-indre { display: flex; justify-content: space-between; gap: 1rem; padding: 1.75rem 0; }
+.bunn a { text-decoration: none; }
+.bunn a:hover { color: var(--blekk); }
+
+@media (max-width: 760px) {
+  .prosjekt { grid-template-columns: 1fr; }
+  .prosjekt-bilde img { aspect-ratio: 16 / 10; }
+}
+
+@media (max-width: 420px) {
+  nav { gap: 0.85rem; }
+  nav a { font-size: 0.88rem; }
+  .logo-navn { font-size: 1.2rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

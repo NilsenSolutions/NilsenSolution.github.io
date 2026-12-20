@@ -1,132 +1,127 @@
 <!DOCTYPE html>
-<html>
+<html lang="no">
 <head>
-<title>NilsenSolution</title>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NilsenSolution – digitale prosjekter av Marius Nilsen</title>
+  <meta name="description" content="NilsenSolution lager nettsider og apper, fra idé til ferdig produkt. Se prosjektene, blant annet Karaffelkameratene: vinsmaking med fasit og kåring.">
+  <link rel="canonical" href="https://nilsensolution.no/">
+  <meta property="og:title" content="NilsenSolution">
+  <meta property="og:description" content="Nettsider og apper, fra idé til ferdig produkt. Se prosjektene.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nilsensolution.no/">
+  <meta property="og:image" content="https://nilsensolution.no/bilder/karaffelkameratene.jpg">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "NilsenSolution",
+    "url": "https://nilsensolution.no/",
+    "founder": { "@type": "Person", "name": "Marius Nilsen" },
+    "owns": [
+      {
+        "@type": "WebApplication",
+        "name": "Karaffelkameratene",
+        "url": "https://karaffelkameratene.no/",
+        "applicationCategory": "LifestyleApplication",
+        "description": "Vinsmaking med fasit og kåring: blindsmaking med poeng, fasit på storskjerm og kåring, rett fra mobilen."
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
-<!-- Navbar (sit on top) -->
-<div class="w3-top">
-  <div class="w3-bar w3-white w3-wide w3-padding w3-card">
-    <img class="w3-image" src="1___Kopi-kopi-removebg-preview.png" alt="NilsenSolutionLogo" width="150" height="145">
-    <!-- Float links to the right. Hide them on small screens -->
-    <div class="w3-right w3-hide-small">
-      <a href="#projects" class="w3-bar-item w3-button">Prosjekter</a>
-      <a href="#about" class="w3-bar-item w3-button">Om</a>
-      <!--a href="#contact" class="w3-bar-item w3-button">Kontakt</a-->
+  <header class="topp">
+    <div class="ramme topp-indre">
+      <a href="/" class="logo" aria-label="NilsenSolution, til toppen">
+        <span class="logo-navn">NILSEN</span>
+        <span class="logo-linje"><span></span>SOLUTION</span>
+      </a>
+      <nav aria-label="Hovedmeny">
+        <a href="#prosjekter">Prosjekter</a>
+        <a href="#om">Om</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
     </div>
-  </div>
-</div>
+  </header>
 
-<!-- Header -->
-<header class="w3-display-container w3-content w3-center" style="max-width:1500px;" id="home">
-  <img class="w3-image" src="NilsenSolution.JPG" alt="Nydelige Trondheim" width="1020" height="980">
-  <div class="w3-display-middle w3-margin-top w3-center">
-    <!img class="w3-image" src="1___Kopi-removebg-preview.png" alt="NilsenSolutionLogo" width="408" height="392">
-  </div>
-</header>
-
-<!-- Page content -->
-<div class="w3-content w3-padding " style="max-width:1564px">
-
-  <!-- Project Section -->
-<div class="w3-container w3-padding-32" id="projects">
-    <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">Prosjekter</h3>
-  </div>
-  
-  <div class="w3-row-padding w3-margin">
-    <div class="w3-col l3 m6 w3-margin-bottom w3-center">
-      <div class="w3-display-container">
-        <div class="w3-display-topleft w3-black w3-padding">Flyvendefoto</div>
-        <a href="https://flyvendefoto.no" target="_blank">
-          <img src="Prosjekter\flyvendefoto.png" alt="Flyvendefoto" style="width:99%">
-        </a>
+  <main>
+    <section class="helt ramme">
+      <p class="overtittel">NilsenSolution</p>
+      <h1>Ideer som blir til noe folk faktisk bruker.</h1>
+      <p class="ingress">Nettsider og apper, fra første idé til ferdig produkt. Her er prosjektene som er laget så langt.</p>
+      <div class="knapper">
+        <a class="knapp knapp-hoved" href="#prosjekter">Se prosjektene</a>
+        <a class="knapp" href="#kontakt">Ta kontakt</a>
       </div>
-    </div>
-    <div class="w3-col l3 m6 w3-margin-bottom w3-center">
-      <div class="w3-display-container">
-        <div class="w3-display-topleft w3-black w3-padding">Fremleie</div>
-        <!--
-        <img src="/w3images/house5.jpg" alt="Fremleie" style="width:99%">
-        -->
+    </section>
+
+    <section id="prosjekter" class="seksjon ramme" aria-labelledby="prosjekter-tittel">
+      <div class="seksjon-hode">
+        <h2 id="prosjekter-tittel">Prosjekter</h2>
+        <p>Et voksende utvalg av det NilsenSolution har bygget.</p>
       </div>
+
+      <div class="prosjekter">
+        <!-- Nytt prosjekt: kopier hele <article> og bytt bilde, tekst og lenke -->
+        <article class="prosjekt">
+          <a class="prosjekt-bilde" href="https://karaffelkameratene.no/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="bilder/karaffelkameratene.jpg" alt="" width="1200" height="667" loading="lazy">
+          </a>
+          <div class="prosjekt-tekst">
+            <p class="prosjekt-type">Webapp · Vinklubber</p>
+            <h3>Karaffelkameratene</h3>
+            <p>Gjør vinkvelden til en blindsmaking med poeng. Påmelding, gjetting fra mobilen, fasit på storskjerm og kåring av kveldens vinkjenner. Flere vinklubber kan bruke den, hver med sin egen gjeng.</p>
+            <ul class="merker" aria-label="Funksjoner">
+              <li>Påmelding</li>
+              <li>Kveldsmodus på mobil</li>
+              <li>Storskjerm</li>
+              <li>Vinlogg</li>
+            </ul>
+            <a class="knapp knapp-hoved" href="https://karaffelkameratene.no/" target="_blank" rel="noopener">Gå til karaffelkameratene.no <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <div class="prosjekt-neste">
+          <p class="prosjekt-type">Kommer</p>
+          <p>Neste prosjekt er på tegnebrettet.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="om" class="seksjon ramme om" aria-labelledby="om-tittel">
+      <div class="seksjon-hode">
+        <h2 id="om-tittel">Om</h2>
+      </div>
+      <p class="om-tekst">NilsenSolution er Marius Nilsens selskap for digitale prosjekter. Målet er enkle løsninger som løser et ekte behov, og som er hyggelige å bruke. Hvert prosjekt starter med en idé og ender med noe som er i bruk.</p>
+    </section>
+
+    <section id="kontakt" class="seksjon ramme kontakt" aria-labelledby="kontakt-tittel">
+      <div class="seksjon-hode">
+        <h2 id="kontakt-tittel">Kontakt</h2>
+        <p>Har du en idé, eller lurer du på noe om prosjektene?</p>
+      </div>
+      <div class="kontakt-valg">
+        <a href="mailto:marius@nilsensolution.no"><span>E-post</span>marius@nilsensolution.no</a>
+        <a href="tel:+4747484344"><span>Telefon</span>474 84 344</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bunn">
+    <div class="ramme bunn-indre">
+      <span>© <span id="aar">2026</span> NilsenSolution</span>
+      <a href="#">Til toppen ↑</a>
     </div>
-    <!-- Add more project blocks as needed -->
-  </div>
-  
-  <!-- About Section -->
-  <div class="w3-container w3-padding-32" id="about">
-    <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">Om</h3>
-    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint
-      occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-      laboris nisi ut aliquip ex ea commodo consequat.
-    </p>
-  </div>
+  </footer>
 
-  <div class="w3-row-padding ">
-    <div class="w3-col l3 m6 w3-margin-bottom">
-      <img src="Gründer.jpg" alt="Marius" style="width:100%">
-      <h3>Marius Nilsen</h3>
-      <!--p class="w3-opacity">Gründer</p-->
-      <p class="w3-opacity">+47 474 84 344</p>
-      <p>Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</p>
-      <button class="w3-button w3-light-grey w3-block" onclick="copyEmail()">Kontakt</button>
-    </p>
-</div>
-
-<!-- JavaScript for å kopiere e-postadressen til utklippstavlen -->
-<script>
-    function copyEmail() {
-        var email = 'marius@nilsensolution.no'; // Bytt ut med din faktiske e-postadresse
-        var tempInput = document.createElement('input');
-        tempInput.value = email;
-        document.body.appendChild(tempInput);
-        tempInput.select();
-        document.execCommand('copy');
-        document.body.removeChild(tempInput);
-
-        alert('E-postadressen er kopiert til utklippstavlen: ' + email);
-    }
-</script>
-
-    </div>
-    <!-- Add more people when needed -->
-    <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
-  </div>
-
-  <!-- Contact Section -->
-  <!--div class="w3-container w3-padding-32" id="contact">
-    <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">Kontakt</h3>
-    <p>Lets get in touch and talk about your next project.</p>
-    <form action="/action_page.php" target="_blank">
-      <input class="w3-input w3-border" type="text" placeholder="Name" required name="Name">
-      <input class="w3-input w3-section w3-border" type="text" placeholder="Email" required name="Email">
-      <input class="w3-input w3-section w3-border" type="text" placeholder="Subject" required name="Subject">
-      <input class="w3-input w3-section w3-border" type="text" placeholder="Comment" required name="Comment">
-      <button class="w3-button w3-black w3-section" type="submit">
-        <i class="fa fa-paper-plane"></i> SEND MESSAGE
-      </button>
-    </form>
-  </div>
--->
-  
-<!-- Image of location/map/logo -->
-<!--
-<div class="w3-container w3-display-container w3-margin-auto w3-center">
-    <img src="\2 – Kopi.png" class="w3-image" style="width:30%">
-  </div>
---> 
-<!-- End page content -->
-</div>
-
-
-<!-- Footer -->
-<footer class="w3-center w3-black w3-padding-16">
-  <p>Powered by <a class="w3-hover-text-green">NilsenSolution</a></p>
-</footer>
-
+  <script>document.getElementById('aar').textContent = new Date().getFullYear();</script>
 </body>
 </html>
